@@ -4,8 +4,8 @@
 The game gets its large files from here: the disk of its Linux system, the program that runs Linux in the
 browser, and the container images of its Catalogue.
 
-Each file is cut into pieces of 256 KiB. The name of a piece is its SHA-256. The game knows these names,
-and it does not use a piece with other bytes.
+Each file is cut into parts of 4 MiB, which are numbered from 0. The game knows the SHA-256 of each 256 KiB
+of them, and it does not use other bytes.
 
 These files hold free software under many licences, such as the GPL, the LGPL, the MPL, the MIT licence and the
 Apache License 2.0:

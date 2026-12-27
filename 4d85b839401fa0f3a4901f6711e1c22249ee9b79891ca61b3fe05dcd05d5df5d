@@ -1,1 +1,0 @@
-{"architecture":"arm64","os":"linux","created":"2026-12-24T00:00:00Z","config":{"Entrypoint":["/shop"],"Cmd":["orders"],"Env":["PATH=/","VERSION=1.1"],"WorkingDir":"/","ExposedPorts":{"8080/tcp":{}}},"rootfs":{"type":"layers","diff_ids":["sha256:2407c89097fe9095faa49cfd076a4fc7e2b3fe1a1e8dd0c7525b03d1586e451c"]}}
