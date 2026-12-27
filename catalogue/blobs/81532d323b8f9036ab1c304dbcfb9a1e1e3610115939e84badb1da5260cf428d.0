@@ -1,0 +1,20 @@
+{
+	"schemaVersion": 2,
+	"mediaType": "application/vnd.oci.image.manifest.v1+json",
+	"config": {
+		"mediaType": "application/vnd.oci.image.config.v1+json",
+		"digest": "sha256:b48de2664ac06f114ce32cb11f7d32ea46300eb81edc0b022f2baff2dddb110a",
+		"size": 480
+	},
+	"layers": [
+		{
+			"mediaType": "application/vnd.oci.image.layer.v1.tar+gzip",
+			"digest": "sha256:523ebb5396d2ad5e8c1606b9aea39c3d6ac9f387ae8e02d9e43f3af24f31a193",
+			"size": 915652
+		}
+	],
+	"annotations": {
+		"org.opencontainers.image.url": "https://github.com/docker-library/busybox",
+		"org.opencontainers.image.version": "1.38.0-musl"
+	}
+}

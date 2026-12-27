@@ -1,0 +1,26 @@
+{
+	"config": {
+		"Cmd": [
+			"sh"
+		],
+		"Env": [
+			"PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin"
+		]
+	},
+	"created": "2026-05-13T02:21:49Z",
+	"history": [
+		{
+			"created": "2026-05-13T02:21:49Z",
+			"created_by": "BusyBox 1.38.0 (musl), Alpine 3.23.8"
+		}
+	],
+	"rootfs": {
+		"type": "layers",
+		"diff_ids": [
+			"sha256:83334bbe806290da0ea8d4b3f0abaa320da9411a436337f48e0d42821ef2b0f5"
+		]
+	},
+	"architecture": "arm64",
+	"os": "linux",
+	"variant": "v8"
+}
