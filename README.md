@@ -10,8 +10,9 @@ of them, and it does not use other bytes.
 These files hold free software under many licences, such as the GPL, the LGPL, the MPL, the MIT licence and the
 Apache License 2.0:
 
-- the parts, their licences and the copyright notices: <https://podport.nl/licences.html>
-- the source of all parts under the GPL, the LGPL and the MPL: the same page links to it, under
-  <https://podport.nl/source/>
+- the list of all parts with their licences: <https://podport.nl/licences.html>
+- the source of all parts under the GPL, the LGPL and the MPL: on the same page, each of these parts links to the
+  files that it was built from
+- the copyright notices of all makers: <https://podport.nl/licences/notices.txt>
 
 PodPort is not connected to Kubernetes, Docker or Podman.
