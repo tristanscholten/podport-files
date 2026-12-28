@@ -13,6 +13,7 @@ Apache License 2.0:
 - the list of all parts with their licences: <https://podport.nl/licences.html>
 - the source of all parts under the GPL, the LGPL and the MPL: on the same page, each of these parts links to the
   files that it was built from
-- the copyright notices of all makers: <https://podport.nl/licences/notices.txt>
+- the texts of these licences: the folder [licences](licences)
+- the copyright notices of all makers: [licences/notices.txt](licences/notices.txt)
 
 PodPort is not connected to Kubernetes, Docker or Podman.
